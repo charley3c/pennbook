@@ -9,6 +9,8 @@ if (prod) {
   Sentry.init();
 }
 
+// TODO: check if job is currently running
+
 await recommendArticles();
 
 process.exit(0);
